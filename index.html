@@ -4,29 +4,38 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Alawabalo</title>
-	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="src/css/style.css">
 </head>
 <body data-page="home" data-auth="any" data-root="">
-	<header id="top_bar"></header>
+
+	<header id="top_bar">
+		<a id="logo" href="index.html">Ala<span class="orange">Wabalo</span></a>
+	</header>
 
 	<div id="page_layout">
+
 		<main id="main_column">
+
 			<section id="hero" class="card">
 				<h1>Ala<span class="orange">Wabalo</span></h1>
 				<p class="muted">A place of expression. Your data stays on your own device.</p>
-				<div class="row center_row">
+
+				<!-- ROW: buttons -->
+				<div id="row_hero_buttons" class="row center_row">
 					<a class="btn btn_orange" href="pages/signup.html">Sign up</a>
 					<a class="btn btn_outline" href="pages/login.html">Log in</a>
 				</div>
 			</section>
+
 		</main>
 	</div>
 
-	<footer id="site_footer"></footer>
+	<footer id="site_footer">
+		AlaWabalo - your data stays on your device.
+		<a href="pages/about.html">About</a><a href="pages/privacy.html">Privacy</a>
+	</footer>
 
-	<script src="db.js"></script>
-	<script src="main.js"></script>
-
+	<script src="src/js/db.js"></script>
+	<script src="src/js/main.js"></script>
 </body>
 </html>
-
